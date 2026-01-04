@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="card-title mb-0">
+                    <i class="fas fa-info-circle"></i> About This Application
+                </h2>
+            </div>
+            <div class="card-body">
+                <h4 class="mb-3">Flask Web Application Example</h4>
+                <p>This is a complete web application built with Flask framework demonstrating various features:</p>
+                
+                <ul>
+                    <li>User management system</li>
+                    <li>Post/blog functionality</li>
+                    <li>RESTful API endpoints</li>
+                    <li>Database integration with SQLAlchemy</li>
+                    <li>Responsive Bootstrap design</li>
+                    <li>Flash messaging system</li>
+                    <li>Error handling</li>
+                </ul>
+                
+                <hr>
+                
+                <h5>Technologies Used:</h5>
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success"></i> Flask - Web Framework</li>
+                            <li><i class="fas fa-check text-success"></i> SQLAlchemy - ORM</li>
+                            <li><i class="fas fa-check text-success"></i> SQLite - Database</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success"></i> Bootstrap 5 - CSS Framework</li>
+                            <li><i class="fas fa-check text-success"></i> Font Awesome - Icons</li>
+                            <li><i class="fas fa-check text-success"></i> Jinja2 - Templating</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-4">
+                    <a href="{{ url_for('index') }}" class="btn btn-primary">
+                        <i class="fas fa-home"></i> Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
